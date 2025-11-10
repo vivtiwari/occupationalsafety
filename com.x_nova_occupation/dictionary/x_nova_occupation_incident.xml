@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<database>
+    <element label="Occupational Incident" name="x_nova_occupation_incident" type="collection" update_access="true" create_access="true" delete_access="true" read_access="true" alter_access="true" client_script_access="true">
+        <element name="heading" label="heading" type="string" max_length="200" mandatory="true" display="true"/>
+        <element name="description" label="Description" type="string" max_length="2000" mandatory="false"/>
+    </element>
+</database>
