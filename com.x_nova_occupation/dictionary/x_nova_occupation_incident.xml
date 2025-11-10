@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<database>
-    <element label="Occupational Incident" name="x_nova_occupation_incident" type="collection" update_access="true" create_access="true" delete_access="true" read_access="true" alter_access="true" client_script_access="true">
-        <element name="heading" label="heading" type="string" max_length="200" mandatory="true" display="true"/>
-        <element name="description" label="Description" type="string" max_length="2000" mandatory="false"/>
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f8663db68301321017b716dfeeaad38d" label="Occupational Incident" max_length="40" name="x_nova_occupation_incident" type="collection">
+        <element attributes="edge_encryption_enabled=true" display="true" label="Heading" mandatory="true" max_length="200" name="heading" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="2000" name="description" type="string"/>
     </element>
 </database>
